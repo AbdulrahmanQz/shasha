@@ -1004,7 +1004,7 @@
   "imdb_votes": 1752,
   "trailer": "https://www.youtube.com/results?search_query=Sense%20and%20Sensibility%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-11-30T14:43:54.474197+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "it feeds": {
   "imdb_id": "tt37679138",
@@ -1154,7 +1154,7 @@
   "imdb_votes": 49,
   "trailer": "https://www.youtube.com/results?search_query=The%20Cat%20in%20the%20Hat%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "euff 2026 hold onto me": {
   "missing": true,
@@ -1662,7 +1662,7 @@
   "imdb_votes": 165,
   "trailer": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-11-30T14:43:54.474197+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "hunger games sunrise on the reaping": {
   "imdb_id": "tt32558705",
@@ -1783,7 +1783,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Aakasamlo%20Oka%20Tara%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-11-30T14:43:54.474197+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "om chapter 1 udhiram the blood": {
   "imdb_id": "tt34515768",
@@ -1833,11 +1833,11 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Focker-In-Law%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "lela bazit khalis": {
   "missing": true,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "hexed": {
   "imdb_id": "tt38077943",
@@ -1861,7 +1861,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hexed%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "paper tiger": {
   "imdb_id": "tt34385689",
@@ -1885,7 +1885,7 @@
   "imdb_votes": 556,
   "trailer": "https://www.youtube.com/results?search_query=Paper%20Tiger%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "hail mary": {
   "imdb_id": "tt44090225",
@@ -1905,7 +1905,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hail%20Mary%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "scorpion": {
   "imdb_id": "tt33473834",
@@ -1927,7 +1927,7 @@
   "imdb_votes": 95,
   "trailer": "https://www.youtube.com/results?search_query=Scorpion%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "grin": {
   "imdb_id": "tt37599451",
@@ -1949,7 +1949,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Grin%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-01T05:19:27.789150+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "fjord": {
   "imdb_id": "tt35410859",
@@ -1972,7 +1972,7 @@
   "imdb_votes": 4193,
   "trailer": "https://www.youtube.com/results?search_query=Fjord%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-11-30T14:43:54.474197+03:00"
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  },
  "yeh prem mol liya": {
   "imdb_id": "tt38907401",
@@ -2023,5 +2023,44 @@
  "gun maaster g9": {
   "missing": true,
   "omdb_at": "2026-12-02T00:16:22.499032+03:00"
+ },
+ "al oyoon al sahera": {
+  "missing": true,
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
+ },
+ "dune part two re release": {
+  "missing": true,
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
+ },
+ "dune part one re release": {
+  "missing": true,
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
+ },
+ "violent night 2": {
+  "imdb_id": "tt32432428",
+  "title_en": "Violent Night 2",
+  "overview": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
+  "genres": [
+   "أكشن",
+   "كوميدي"
+  ],
+  "runtime": null,
+  "release_date": "2026-12-04",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTQ0ZjI1Y2MtMDZmNC00Y2JlLTg3ZjAtYWQ0MTVmMGQ5MjRkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "director": "Tommy Wirkola",
+  "cast": [
+   "David Harbour",
+   "Maggie Nicole Robertson",
+   "Daniela Melchior"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Violent%20Night%202%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
+ },
+ "spider man brand new brand new day": {
+  "missing": true,
+  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
  }
 }
