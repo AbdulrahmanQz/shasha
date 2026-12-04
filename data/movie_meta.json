@@ -1004,7 +1004,7 @@
   "imdb_votes": 1752,
   "trailer": "https://www.youtube.com/results?search_query=Sense%20and%20Sensibility%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-02T19:52:53.183243+03:00"
+  "omdb_at": "2026-12-04T12:57:07.798449+03:00"
  },
  "it feeds": {
   "imdb_id": "tt37679138",
@@ -1613,7 +1613,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=I%20Play%20Rocky%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-11-30T14:43:54.474197+03:00"
+  "omdb_at": "2026-12-04T12:57:07.798449+03:00"
  },
  "traveller s hell": {
   "missing": true,
@@ -2110,5 +2110,77 @@
   "trailer": "https://www.youtube.com/results?search_query=Maserati%3A%20the%20Brothers%202025%20trailer",
   "missing": false,
   "omdb_at": "2026-12-03T21:51:46.910736+03:00"
+ },
+ "hello kadhal": {
+  "missing": true,
+  "omdb_at": "2026-12-04T12:57:07.798449+03:00"
+ },
+ "eetha": {
+  "imdb_id": "tt38840418",
+  "title_en": "Eetha",
+  "overview": "Follows Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer who rose from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
+  "genres": [
+   "سيرة",
+   "دراما"
+  ],
+  "runtime": null,
+  "release_date": "2026-08-28",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTU1NzU2Nzk0MV5BMl5BanBnXkFtZTgwMzIzMzg4MjE@._V1_QL75_UX280_CR0,26,280,280_.jpg",
+  "director": "Laxman Utekar",
+  "cast": [
+   "Shraddha Kapoor",
+   "Randeep Hooda",
+   "Anant Joshi"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Eetha%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-04T12:57:07.798449+03:00"
+ },
+ "maatrubhmi may war rest in peace": {
+  "missing": true,
+  "omdb_at": "2026-12-04T12:57:07.798449+03:00"
+ },
+ "sophia": {
+  "imdb_id": "tt42192345",
+  "title_en": "Sophia Setembro de 1963",
+  "overview": "Through the fragments of her diary and poems, two filmmakers retrace the steps of the Portuguese poet Sophia de Mello Breyner on her first trip to Greece, in 1963, chasing the country's impossible Gods, ideas and ruins in the 21st...",
+  "genres": [
+   "دراما"
+  ],
+  "runtime": 84,
+  "release_date": "2026-07-30",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzVkNTZmNmYtNjQzYy00YTZiLWE2YTMtYmMxZjEzMTllZjA5XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+  "director": "Vanessa Duarte",
+  "cast": [],
+  "imdb_rating": "6.0",
+  "imdb_votes": 5,
+  "trailer": "https://www.youtube.com/results?search_query=Sophia%20Setembro%20de%201963%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-04T12:57:07.798449+03:00"
+ },
+ "train": {
+  "imdb_id": "tt27192640",
+  "title_en": "Train",
+  "overview": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
+  "genres": [
+   "أكشن",
+   "إثارة"
+  ],
+  "runtime": null,
+  "release_date": "",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2I1N2JjNGItMTg5NS00YTg2LTkyMTItMGY1YjA4ZGU2ODNmXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+  "director": "Mysskin",
+  "cast": [
+   "Vijay Sethupathi",
+   "Shruti Haasan",
+   "Divya Sharma"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Train%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-04T12:57:07.798449+03:00"
  }
 }
