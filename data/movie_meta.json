@@ -1905,7 +1905,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hail%20Mary%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-08T05:09:57.666306+03:00"
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
  },
  "scorpion": {
   "imdb_id": "tt33473834",
@@ -2182,5 +2182,133 @@
   "trailer": "https://www.youtube.com/results?search_query=Train%202026%20trailer",
   "missing": false,
   "omdb_at": "2026-12-09T15:52:08.552893+03:00"
+ },
+ "as good as dead 2": {
+  "missing": true,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+ },
+ "gentleman": {
+  "imdb_id": "tt36415524",
+  "title_en": "The Gentleman Thief",
+  "overview": "A retired master thief must protect his impulsive brother from disaster when a $100M yacht heist spirals into a dangerous web of deception. Old foes emerge as the stakes rise, forcing him to use every trick he knows to stay alive.",
+  "genres": [
+   "أكشن"
+  ],
+  "runtime": 97,
+  "release_date": "2026-07-28",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMGVmZDYxMmMtNjcyYy00ZTdmLThjMTgtMjk3MmUwZmRhZjFlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "director": "Randall Emmett",
+  "cast": [
+   "John Travolta",
+   "Rebecca De Mornay",
+   "Lukas Haas"
+  ],
+  "imdb_rating": "3.7",
+  "imdb_votes": 979,
+  "trailer": "https://www.youtube.com/results?search_query=The%20Gentleman%20Thief%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+ },
+ "above the below": {
+  "imdb_id": "tt29634374",
+  "title_en": "Above the Below",
+  "overview": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
+  "genres": [
+   "أكشن",
+   "خيال علمي",
+   "إثارة"
+  ],
+  "runtime": null,
+  "release_date": "2026-12-04",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzEzMTI2NjEyNF5BMl5BanBnXkFtZTcwNTA0OTE4OA@@._V1_QL75_UX280_CR0,25,280,280_.jpg",
+  "director": "Idris Elba",
+  "cast": [
+   "Idris Elba",
+   "Hero Fiennes Tiffin",
+   "Caitlin FitzGerald"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Above%20the%20Below%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+ },
+ "bury the devil": {
+  "imdb_id": "tt29719182",
+  "title_en": "Bury the Devil",
+  "overview": "When a hospice nurse finds herself trapped with a dementia patient, she begins to suspect something else is wrong with the woman, something otherworldly, and must fight to survive the night.",
+  "genres": [
+   "إثارة"
+  ],
+  "runtime": 86,
+  "release_date": "2026-03-06",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmMwODcxNGEtYWYzNC00YWRiLThlMDQtYmU1MmVkOGU3NzFiXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+  "director": "Adam O&apos;Brien",
+  "cast": [
+   "Jason Cavalier",
+   "Emmanuelle Lussier Martinez",
+   "Dawn Ford"
+  ],
+  "imdb_rating": "5.8",
+  "imdb_votes": 61,
+  "trailer": "https://www.youtube.com/results?search_query=Bury%20the%20Devil%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+ },
+ "spring in imroz": {
+  "missing": true,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+ },
+ "odyssey re release": {
+  "missing": true,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+ },
+ "wicker": {
+  "imdb_id": "tt29611136",
+  "title_en": "Wicker",
+  "overview": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
+  "genres": [
+   "كوميدي",
+   "دراما",
+   "فانتازيا"
+  ],
+  "runtime": 105,
+  "release_date": "2026-10-30",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODliMTEzMTUtOGFlZS00NTgxLThjODEtMzcwNTE1OWE5Mzg2XkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+  "director": "Alex Huston Fischer",
+  "cast": [
+   "Olivia Colman",
+   "Alexander Skarsgård",
+   "Elizabeth Debicki"
+  ],
+  "imdb_rating": "7.4",
+  "imdb_votes": 4315,
+  "trailer": "https://www.youtube.com/results?search_query=Wicker%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+ },
+ "jumbo": {
+  "imdb_id": "tt28942997",
+  "title_en": "Mumbo Jumbo",
+  "overview": "In an adventurous journey Mumbo Jumbo magically grows into a giant size. Now, with his three friends he has to go on a dangerous journey to find the scary witch Baba Yaga, and ask her to turn him small again.",
+  "genres": [
+   "أنميشن",
+   "عائلي",
+   "فانتازيا"
+  ],
+  "runtime": 83,
+  "release_date": "2026-01-29",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2QxYTU0MmUtZmYwNi00NmM4LWE0NmUtYTI3ZWFhMTQ0M2ZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "director": "Stine Marie Buhl",
+  "cast": [
+   "Lars Mikkelsen",
+   "Cecilie Stenspil",
+   "Dick Kaysø"
+  ],
+  "imdb_rating": "6.5",
+  "imdb_votes": 104,
+  "trailer": "https://www.youtube.com/results?search_query=Mumbo%20Jumbo%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
  }
 }
