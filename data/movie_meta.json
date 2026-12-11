@@ -1905,7 +1905,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hail%20Mary%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "scorpion": {
   "imdb_id": "tt33473834",
@@ -2140,7 +2140,7 @@
  },
  "maatrubhmi may war rest in peace": {
   "missing": true,
-  "omdb_at": "2026-12-09T15:52:08.552893+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "sophia": {
   "imdb_id": "tt42192345",
@@ -2181,11 +2181,11 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Train%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-09T15:52:08.552893+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "as good as dead 2": {
   "missing": true,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "gentleman": {
   "imdb_id": "tt36415524",
@@ -2207,7 +2207,7 @@
   "imdb_votes": 979,
   "trailer": "https://www.youtube.com/results?search_query=The%20Gentleman%20Thief%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "above the below": {
   "imdb_id": "tt29634374",
@@ -2231,7 +2231,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Above%20the%20Below%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "bury the devil": {
   "imdb_id": "tt29719182",
@@ -2253,15 +2253,15 @@
   "imdb_votes": 61,
   "trailer": "https://www.youtube.com/results?search_query=Bury%20the%20Devil%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "spring in imroz": {
   "missing": true,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "odyssey re release": {
   "missing": true,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "wicker": {
   "imdb_id": "tt29611136",
@@ -2285,7 +2285,7 @@
   "imdb_votes": 4315,
   "trailer": "https://www.youtube.com/results?search_query=Wicker%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  },
  "jumbo": {
   "imdb_id": "tt28942997",
@@ -2309,6 +2309,28 @@
   "imdb_votes": 104,
   "trailer": "https://www.youtube.com/results?search_query=Mumbo%20Jumbo%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-10T07:14:24.946619+03:00"
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
+ },
+ "mr bhaarath": {
+  "imdb_id": "tt35063806",
+  "title_en": "Mr Bhaarath",
+  "overview": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective.",
+  "genres": [
+   "كوميدي"
+  ],
+  "runtime": null,
+  "release_date": "2026-10-01",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWUyMDhlZjctYWFjMS00OGJhLTllYTUtNjIwNmMwYjNmMDFkXkEyXkFqcGc@._V1_QL75_UX380_CR0,19,380,562_.jpg",
+  "director": "Niranjan",
+  "cast": [
+   "Samyuktha Viswanathan",
+   "Nidhi Pradeep",
+   "Adithya Kathir"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Mr%20Bhaarath%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-11T13:19:42.996705+03:00"
  }
 }
