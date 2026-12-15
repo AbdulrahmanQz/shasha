@@ -1905,7 +1905,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hail%20Mary%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-13T11:40:05.537925+03:00"
+  "omdb_at": "2026-12-15T15:44:34.088768+03:00"
  },
  "scorpion": {
   "imdb_id": "tt33473834",
@@ -2207,7 +2207,7 @@
   "imdb_votes": 979,
   "trailer": "https://www.youtube.com/results?search_query=The%20Gentleman%20Thief%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-14T04:01:42.034406+03:00"
+  "omdb_at": "2026-12-15T15:44:34.088768+03:00"
  },
  "above the below": {
   "imdb_id": "tt29634374",
@@ -2253,7 +2253,7 @@
   "imdb_votes": 61,
   "trailer": "https://www.youtube.com/results?search_query=Bury%20the%20Devil%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-14T04:01:42.034406+03:00"
+  "omdb_at": "2026-12-15T15:44:34.088768+03:00"
  },
  "spring in imroz": {
   "missing": true,
@@ -2332,5 +2332,33 @@
   "trailer": "https://www.youtube.com/results?search_query=Mr%20Bhaarath%202026%20trailer",
   "missing": false,
   "omdb_at": "2026-12-14T18:44:52.103896+03:00"
+ },
+ "dune part three preview screening": {
+  "missing": true,
+  "omdb_at": "2026-12-15T15:44:34.088768+03:00"
+ },
+ "avengers doomsday": {
+  "imdb_id": "tt21357150",
+  "title_en": "Avengers: Doomsday",
+  "overview": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+  "genres": [
+   "أكشن",
+   "مغامرة",
+   "خيال علمي"
+  ],
+  "runtime": 165,
+  "release_date": "2026-12-18",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTdlMDgxNjAtNjkxOC00ZDYxLTg3MDEtZmIwZjIxOGMwYjVkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "director": "Anthony Russo",
+  "cast": [
+   "Robert Downey Jr.",
+   "Pedro Pascal",
+   "Chris Hemsworth"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-15T15:44:34.088768+03:00"
  }
 }
