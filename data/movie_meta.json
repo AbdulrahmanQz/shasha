@@ -2384,5 +2384,52 @@
   "trailer": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Three%202026%20trailer",
   "missing": false,
   "omdb_at": "2026-12-16T09:37:15.807596+03:00"
+ },
+ "makkal kaavalan": {
+  "imdb_id": "tt43748976",
+  "title_en": "Makkal Kaavalan",
+  "overview": "A simple man determined to live with dignity until a corrupt system leaves him with just two choices: surrender or resist. What begins as one man's struggle for survival grows into something far larger, forcing him to become a lea...",
+  "genres": [
+   "أكشن",
+   "دراما",
+   "إثارة"
+  ],
+  "runtime": null,
+  "release_date": "2026-12-04",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjBmODNmN2MtNWViOC00YWU5LWFkMWItZmU5ODM4ZGZhMDZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "director": "Santhosh Kumar",
+  "cast": [
+   "Sabumon Abdusamad",
+   "Vagai Chandrasekhar",
+   "Jenson Dhivakar"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Makkal%20Kaavalan%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-17T08:59:00.944408+03:00"
+ },
+ "mouse hunt for christmas": {
+  "imdb_id": "tt35727399",
+  "title_en": "A Mouse Hunt for Christmas",
+  "overview": "A family comes to their aunt's abandoned house to celebrate X-mas in the country, unaware that a family of mice already inhabits the house, and they are not interested in visitors. So only one thing to do: set traps, be sharp and ...",
+  "genres": [
+   "كوميدي",
+   "عائلي"
+  ],
+  "runtime": 80,
+  "release_date": "2025-11-07",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTVjZDYzN2QtYzMzYi00OWRjLWI3ZjYtMThkODhiZmJkOTA5XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+  "director": "Henrik Martin Dahlsbakken",
+  "cast": [
+   "Vegard Strand Eide",
+   "Pål Sverre Hagen",
+   "Sara Khorami"
+  ],
+  "imdb_rating": "6.0",
+  "imdb_votes": 687,
+  "trailer": "https://www.youtube.com/results?search_query=A%20Mouse%20Hunt%20for%20Christmas%202025%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-17T08:59:00.944408+03:00"
  }
 }
