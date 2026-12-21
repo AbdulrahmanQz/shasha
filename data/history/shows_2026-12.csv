@@ -14465,3 +14465,679 @@ scraped_at,chain,cinema_slug,city,movie_id,title_clean,experience,language,ratin
 2026-12-21T01:28:42+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T01:25+03:00
 2026-12-21T01:28:42+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T03:15+03:00
 2026-12-21T01:28:42+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T03:25+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T05:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T05:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T05:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T05:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T05:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T05:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T05:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T05:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T05:20+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T05:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T05:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T06:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T06:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T06:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T06:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T06:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T06:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T06:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T07:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T07:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-21T07:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T07:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T07:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T07:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T07:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T07:40+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T08:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T08:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T08:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T08:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T08:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T08:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-21T08:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T08:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-21T08:50+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T09:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T09:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T09:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-21T09:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T09:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T09:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T09:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T09:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T09:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-21T09:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T09:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-21T09:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T09:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T09:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T09:35+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T09:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T09:45+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,2c110dd8,Makkal Kaavalan,Standard,,,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T10:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T10:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T10:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T10:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T10:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T10:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T10:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T10:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T10:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T10:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T10:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,49b8a8ec,Mayan Beyond The Shadows: Chapter 1,Standard,مالايالامي,R18,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T11:20+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T11:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T11:35+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T11:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T11:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T11:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T12:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T12:05+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T12:05+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T12:05+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T12:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T12:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T12:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera: For Ladies,Standard,عربي,R15,2026-12-21T12:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T12:15+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-21T12:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T12:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T12:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-21T12:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T12:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T12:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T12:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T12:45+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T12:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T12:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T12:50+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T12:50+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T13:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera: For Ladies,Standard,عربي,R15,2026-12-21T13:10+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T13:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T13:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T13:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-21T13:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T13:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:30+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:35+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:40+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T13:40+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T13:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T13:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T13:45+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T13:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T13:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T13:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,49b8a8ec,Mayan Beyond The Shadows: Chapter 1,Standard,مالايالامي,R18,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T14:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T14:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:15+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:20+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T14:20+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:20+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:25+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T14:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T14:40+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T14:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T14:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T14:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T14:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T14:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T14:50+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T15:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T15:05+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:10+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T15:20+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:25+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-21T15:25+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:25+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-21T15:30+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-21T15:35+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T15:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T15:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T15:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T15:50+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,2c110dd8,Makkal Kaavalan,Standard,,,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-21T16:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T16:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T16:15+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T16:20+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:30+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:40+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T16:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T16:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T16:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T16:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T16:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T16:45+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera:Visually Impaired,Standard,عربي,R15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,49b8a8ec,Mayan Beyond The Shadows: Chapter 1,Standard,مالايالامي,R18,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T17:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T17:05+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:10+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:10+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera:Visually Impaired,Standard,عربي,R15,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:20+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T17:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T17:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T17:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-21T17:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:35+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:40+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T17:40+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T17:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T17:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T17:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T17:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-21T17:50+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T17:50+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T18:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T18:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera: For Ladies,Standard,عربي,R15,2026-12-21T18:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T18:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T18:25+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-21T18:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T18:30+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:40+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T18:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera:Deaf&Hard of Hearing,Standard,عربي,R15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,9e898261,Hadoota,Kids,عربي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T19:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:10+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:10+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T19:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-21T19:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T19:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T19:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T19:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T19:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T19:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T19:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:35+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T19:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T19:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T19:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T19:45+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T19:50+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T20:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-21T20:10+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T20:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T20:20+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T20:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T20:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T20:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T20:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T20:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T20:45+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T20:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T21:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:10+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T21:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T21:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera:Deaf&Hard of Hearing,Standard,عربي,R15,2026-12-21T21:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T21:15+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T21:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:20+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-21T21:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-21T21:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera: For Ladies,Standard,عربي,R15,2026-12-21T21:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T21:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T21:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T21:35+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,9e898261,Hadoota,Kids,عربي,PG15,2026-12-21T21:35+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T21:40+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T21:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T21:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T21:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T21:50+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T21:50+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:55+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-21T21:55+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T21:55+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:10+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-21T22:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:35+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T22:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T22:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T22:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T22:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T22:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-21T22:50+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,2c110dd8,Makkal Kaavalan,Standard,,,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-21T23:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:10+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-21T23:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-21T23:25+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-21T23:40+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:50+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-21T23:50+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-21T23:50+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T00:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,f62c1a6b,Spider-Man: (Brand New) Brand New Day,Kids,إنجليزي,PG15,2026-12-22T00:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:05+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,9e898261,Hadoota,Kids,عربي,PG15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-22T00:20+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:25+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-22T00:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-22T00:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,إنجليزي,PG,2026-12-22T00:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:35+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T00:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-22T00:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T00:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-22T00:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,إنجليزي,PG12,2026-12-22T00:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-22T00:55+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Kids,عربي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-22T01:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-22T01:05+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:10+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:10+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-22T01:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-22T01:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-22T01:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T01:25+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:30+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:35+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:35+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:40+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T01:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T01:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-22T01:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,49b8a8ec,Mayan Beyond The Shadows: Chapter 1,Standard,مالايالامي,R18,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T02:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:05+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:15+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-22T02:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:30+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-22T02:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:30+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-22T02:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:30+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T02:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:40+03:00
+2026-12-21T05:13:40+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T02:40+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-22T02:40+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-22T02:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,9e898261,Hadoota,Kids,عربي,PG15,2026-12-22T02:45+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T02:45+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-22T02:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T02:45+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-22T02:45+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,86339f77,Jumbo,Kids,إنجليزي,PG12,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,f62c1a6b,Spider-Man: (Brand New) Brand New Day,Kids,إنجليزي,PG15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T03:00+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:05+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:10+03:00
+2026-12-21T05:13:40+03:00,vox,atyaf-mall-riyadh,riyadh,82abaef8,A Mouse Hunt For Christmas,Kids,,,2026-12-22T03:15+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-22T03:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-22T03:15+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-22T03:15+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T03:15+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T03:20+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Kids,عربي,PG15,2026-12-22T03:25+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-22T03:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-22T03:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-22T03:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-22T03:30+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:30+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-22T03:30+03:00
+2026-12-21T05:13:40+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:40+03:00
+2026-12-21T05:13:40+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:40+03:00
+2026-12-21T05:13:40+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:45+03:00
+2026-12-21T05:13:40+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:45+03:00
+2026-12-21T05:13:40+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-22T03:45+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-22T03:45+03:00
+2026-12-21T05:13:40+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:50+03:00
+2026-12-21T05:13:40+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-22T03:55+03:00
