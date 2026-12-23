@@ -1154,7 +1154,7 @@
   "imdb_votes": 3165,
   "trailer": "https://www.youtube.com/results?search_query=The%20Cat%20in%20the%20Hat%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-21T22:05:14.340914+03:00"
+  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
  },
  "euff 2026 hold onto me": {
   "missing": true,
@@ -1861,7 +1861,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hexed%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-21T22:05:14.340914+03:00"
+  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
  },
  "paper tiger": {
   "imdb_id": "tt34385689",
@@ -2359,7 +2359,7 @@
   "imdb_votes": 108829,
   "trailer": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-22T04:30:17.338124+03:00"
+  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
  },
  "dune part three": {
   "imdb_id": "tt31378509",
@@ -2431,5 +2431,29 @@
   "trailer": "https://www.youtube.com/results?search_query=A%20Mouse%20Hunt%20for%20Christmas%202025%20trailer",
   "missing": false,
   "omdb_at": "2026-12-23T01:03:20.647214+03:00"
+ },
+ "jumanji open world": {
+  "imdb_id": "tt26735127",
+  "title_en": "Jumanji: Open World",
+  "overview": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series.",
+  "genres": [
+   "أكشن",
+   "مغامرة",
+   "كوميدي"
+  ],
+  "runtime": null,
+  "release_date": "2026-12-25",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjgxZmExZDYtNDhkZS00YWI0LTlmOWQtZWRhYzY0ZWY4ODljXkEyXkFqcGc@._V1_QL75_UY562_CR179,0,380,562_.jpg",
+  "director": "Jake Kasdan",
+  "cast": [
+   "Dwayne Johnson",
+   "Karen Gillan",
+   "Jack Black"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
  }
 }
