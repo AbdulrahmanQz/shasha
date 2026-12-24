@@ -1154,7 +1154,7 @@
   "imdb_votes": 3165,
   "trailer": "https://www.youtube.com/results?search_query=The%20Cat%20in%20the%20Hat%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
  },
  "euff 2026 hold onto me": {
   "missing": true,
@@ -1861,7 +1861,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hexed%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
  },
  "paper tiger": {
   "imdb_id": "tt34385689",
@@ -2359,7 +2359,7 @@
   "imdb_votes": 108829,
   "trailer": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
  },
  "dune part three": {
   "imdb_id": "tt31378509",
@@ -2454,6 +2454,122 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-23T05:28:24.605048+03:00"
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
+ },
+ "athimanoharam": {
+  "imdb_id": "tt37539458",
+  "title_en": "Athimanoharam",
+  "overview": "A police Sub-Inspector faces mounting pressures at work while struggling with personal difficulties, forcing him to balance the demands of his duty with challenges in his private life.",
+  "genres": [
+   "أكشن",
+   "كوميدي",
+   "جريمة"
+  ],
+  "runtime": null,
+  "release_date": "2026-12-24",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTQ2ZmY3MjEtMmE2OC00MWI5LTgxYWUtNWRjYjRlYmMwMTcxXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+  "director": "Tharun Moorthy",
+  "cast": [
+   "Mohanlal",
+   "Jagadish",
+   "Meera Jasmine"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Athimanoharam%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
+ },
+ "angry birds movie 3": {
+  "imdb_id": "tt32557122",
+  "title_en": "The Angry Birds Movie 3",
+  "overview": "Join Red and Chuck for more new, fun and electrifying adventures.",
+  "genres": [
+   "أنميشن",
+   "أكشن",
+   "مغامرة"
+  ],
+  "runtime": null,
+  "release_date": "2026-12-23",
+  "poster": "https://m.media-amazon.com/images/M/MV5BM2JlNjA5ZDItNjI4OC00YTQ3LWJiOGQtZGJiN2FkZDc2MDE0XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+  "director": "John Rice",
+  "cast": [
+   "Anna Cathcart",
+   "Keke Palmer",
+   "Lily James"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
+ },
+ "dada": {
+  "imdb_id": "tt37897165",
+  "title_en": "Don Dada",
+  "overview": "",
+  "genres": [
+   "جريمة"
+  ],
+  "runtime": 84,
+  "release_date": "",
+  "poster": "",
+  "director": "Billy Ray Valentine",
+  "cast": [
+   "Pat Jah Love",
+   "Cedric D. Collins",
+   "Arthur Richardson"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Don%20Dada%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
+ },
+ "king": {
+  "imdb_id": "tt41740490",
+  "title_en": "KING",
+  "overview": "King, a champion of the fighting organization, lives, trains, and fights under one roof with his roommate Sam. They compete weekly in grueling matches that leave them bruised and battered. Their landlord and promoter promises to g...",
+  "genres": [
+   "Short",
+   "دراما"
+  ],
+  "runtime": 17,
+  "release_date": "2026-07-26",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODhjMDU3OTktZTcxOS00ZjlhLWEzNzgtZTZkMTU0NmIxYzM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "director": "Morgan Henry",
+  "cast": [
+   "Alessandro Leone",
+   "Charles Landry Casimir",
+   "Kreg Weiss"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=KING%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
+ },
+ "thagappan": {
+  "imdb_id": "tt43534206",
+  "title_en": "Thagappan",
+  "overview": "",
+  "genres": [
+   "دراما",
+   "عائلي"
+  ],
+  "runtime": null,
+  "release_date": "",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYmU3OTE3NmMtOTg5Ny00NjhjLTkxNGMtYzBiNjcxMjNjMmM3XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+  "director": "Ra. Venkat",
+  "cast": [
+   "Jiiva",
+   "Keshav",
+   "Hari Rajan"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Thagappan%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-24T06:21:59.084569+03:00"
  }
 }

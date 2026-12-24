@@ -16673,3 +16673,655 @@ scraped_at,chain,cinema_slug,city,movie_id,title_clean,experience,language,ratin
 2026-12-24T02:04:25+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T03:10+03:00
 2026-12-24T02:04:25+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T03:30+03:00
 2026-12-24T02:04:25+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T06:20+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T06:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T06:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T06:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T07:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T07:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T07:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T07:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T07:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,عربي,PG,2026-12-24T08:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T08:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T08:05+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T08:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T08:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T08:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-24T08:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T09:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T09:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-24T09:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T09:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T09:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T09:15+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T09:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T09:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T09:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T09:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T09:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T09:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T09:35+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T09:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T09:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,c338a363,Thagappan,Standard,,,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T10:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T10:05+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T10:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T10:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T10:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T10:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T10:20+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T10:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T10:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T10:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T10:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T10:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T10:45+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T11:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T11:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T11:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T11:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T11:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T11:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T11:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T11:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T11:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T11:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T11:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T11:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T11:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-24T11:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T11:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T11:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T11:45+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T12:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-24T12:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,عربي,PG,2026-12-24T12:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T12:20+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T12:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T12:35+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T12:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T12:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T12:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b01abf84,Dada,Standard,,,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-24T13:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T13:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T13:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T13:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T13:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T13:20+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T13:25+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T13:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T13:35+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T13:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T13:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T13:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-24T13:45+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T13:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T13:50+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T14:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T14:10+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T14:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T14:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T14:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T14:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T14:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T14:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T14:20+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T14:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T14:40+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T14:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-24T14:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T14:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T15:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T15:10+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-24T15:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-24T15:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T15:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T15:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,عربي,PG,2026-12-24T15:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T15:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T15:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-24T15:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T15:40+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T15:40+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T15:40+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T15:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T15:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T15:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T15:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T15:50+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T16:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:10+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T16:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,c338a363,Thagappan,Standard,,,2026-12-24T16:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T16:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T16:15+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:20+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,عربي,PG,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T16:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T16:40+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T16:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,9e898261,Hadoota,Premium,عربي,PG15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T17:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T17:10+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T17:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T17:15+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T17:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T17:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T17:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T17:20+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T17:20+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,58ed6d28,Hexed,Kids,عربي,PG12,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T17:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T17:35+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T17:40+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T17:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T17:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T17:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T17:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T17:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T18:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T18:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-24T18:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-24T18:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T18:15+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T18:25+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera:Deaf&Hard of Hearing,Standard,عربي,R15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T18:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T18:35+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T18:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T18:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T18:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T18:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T18:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T18:50+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera:Deaf&Hard of Hearing,Standard,عربي,R15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T19:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T19:10+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T19:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,عربي,PG,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T19:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T19:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T19:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T19:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-24T19:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T19:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T19:50+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday,Theatre,إنجليزي,PG15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T20:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T20:05+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T20:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T20:15+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T20:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T20:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T20:20+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T20:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T20:35+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T20:35+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,عربي,PG,2026-12-24T20:40+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T20:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T20:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Standard,إنجليزي,PG,2026-12-24T20:50+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T20:50+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T20:55+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T20:55+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T21:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T21:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T21:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-24T21:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T21:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T21:35+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T21:35+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T21:40+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T21:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,53d29a14,The Cat In The Hat,Kids,عربي,PG,2026-12-24T22:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T22:05+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T22:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Premium,إنجليزي,PG15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T22:40+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T22:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T22:45+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T22:50+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T22:50+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T23:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-24T23:05+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T23:10+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-24T23:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-24T23:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-24T23:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-24T23:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-24T23:15+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,9e898261,Hadoota,Premium,عربي,PG15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,عربي,PG,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-24T23:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T23:35+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-24T23:35+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-24T23:40+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T23:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T23:45+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-24T23:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-24T23:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-24T23:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-24T23:45+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-24T23:50+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-24T23:55+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Kids,إنجليزي,PG15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T00:10+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-25T00:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-25T00:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T00:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-25T00:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T00:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T00:20+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T00:20+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T00:20+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T00:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T00:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-25T00:45+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,9e898261,Hadoota,Standard,عربي,PG15,2026-12-25T00:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-25T00:45+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T00:50+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Premium,إنجليزي,PG15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T01:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T01:10+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-25T01:15+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-25T01:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-25T01:20+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T01:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-25T01:40+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,ae0b353b,The Angry Birds Movie 3,Kids,إنجليزي,PG,2026-12-25T01:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T01:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Kids,إنجليزي,PG15,2026-12-25T01:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T01:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T01:45+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-25T01:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-25T01:55+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,VIP,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Kids,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T02:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T02:05+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,IMAX,إنجليزي,PG15,2026-12-25T02:15+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-25T02:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T02:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-25T02:25+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T02:25+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Theatre,إنجليزي,PG15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Kids,إنجليزي,PG15,2026-12-25T02:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-25T02:35+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T02:35+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-25T02:40+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T02:40+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T02:40+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T02:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,114e6dc0,Dune: Part Three,VIP,إنجليزي,PG15,2026-12-25T02:45+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T02:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T02:45+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T02:55+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,VIP,عربي,R15,2026-12-25T03:00+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-25T03:10+03:00
+2026-12-24T06:21:59+03:00,vox,via-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T03:10+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,VIP,إنجليزي,PG15,2026-12-25T03:15+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-25T03:15+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b2086154,King,Standard,هندي,R15,2026-12-25T03:15+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2026-12-25T03:15+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T03:15+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-25T03:20+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T03:25+03:00
+2026-12-24T06:21:59+03:00,vox,the-spot-sheikh-jaber-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,114e6dc0,Dune: Part Three,Premium,إنجليزي,PG15,2026-12-25T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Standard,إنجليزي,PG15,2026-12-25T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday,Premium,إنجليزي,PG15,2026-12-25T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,sahara-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Standard,إنجليزي,PG15,2026-12-25T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday,Kids,إنجليزي,PG15,2026-12-25T03:30+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T03:40+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Theatre,عربي,R15,2026-12-25T03:40+03:00
+2026-12-24T06:21:59+03:00,vox,the-roof-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T03:40+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,58e38de7,Athimanoharam,Standard,مالايالامي,R18,2026-12-25T03:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),VIP,إنجليزي,PG15,2026-12-25T03:45+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Premium,عربي,R15,2026-12-25T03:45+03:00
+2026-12-24T06:21:59+03:00,vox,riyadh-park-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T03:45+03:00
+2026-12-24T06:21:59+03:00,vox,roshn-front-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2026-12-25T03:45+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-25T03:50+03:00
+2026-12-24T06:21:59+03:00,vox,al-qasr-mall-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),MAX,إنجليزي,PG15,2026-12-25T03:50+03:00
+2026-12-24T06:21:59+03:00,vox,atyaf-mall-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2026-12-25T03:55+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,b70f355b,Avengers: Doomsday (Infinity Vision),Theatre,إنجليزي,PG15,2026-12-25T03:55+03:00
+2026-12-24T06:21:59+03:00,vox,century-corner-riyadh,riyadh,d8f8f003,Jumanji: Open World,Theatre,إنجليزي,PG15,2026-12-25T03:59+03:00
