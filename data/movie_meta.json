@@ -1154,7 +1154,7 @@
   "imdb_votes": 3165,
   "trailer": "https://www.youtube.com/results?search_query=The%20Cat%20in%20the%20Hat%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "euff 2026 hold onto me": {
   "missing": true,
@@ -1377,7 +1377,7 @@
  },
  "hadoota": {
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00",
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00",
   "imdb_id": "tt43638234",
   "title_en": "Hadoota",
   "overview": "Hadoota (Ahmed Helmy), a 40-year-old thug, can't remember the hiding place of a witness he kidnapped. He resorts to a hypnosis therapist (Amina Khalil) to retrieve this missing information. But, in order to restore his memory, he ...",
@@ -1861,7 +1861,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hexed%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "paper tiger": {
   "imdb_id": "tt34385689",
@@ -2359,7 +2359,7 @@
   "imdb_votes": 108829,
   "trailer": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "dune part three": {
   "imdb_id": "tt31378509",
@@ -2383,7 +2383,7 @@
   "imdb_votes": 38662,
   "trailer": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Three%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "makkal kaavalan": {
   "imdb_id": "tt43748976",
@@ -2435,26 +2435,26 @@
  "jumanji open world": {
   "imdb_id": "tt26735127",
   "title_en": "Jumanji: Open World",
-  "overview": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series.",
+  "overview": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
   "genres": [
    "أكشن",
    "مغامرة",
    "كوميدي"
   ],
-  "runtime": null,
+  "runtime": 126,
   "release_date": "2026-12-25",
-  "poster": "https://m.media-amazon.com/images/M/MV5BZjgxZmExZDYtNDhkZS00YWI0LTlmOWQtZWRhYzY0ZWY4ODljXkEyXkFqcGc@._V1_QL75_UY562_CR179,0,380,562_.jpg",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
   "director": "Jake Kasdan",
   "cast": [
    "Dwayne Johnson",
-   "Karen Gillan",
+   "Kevin Hart",
    "Jack Black"
   ],
-  "imdb_rating": "",
-  "imdb_votes": null,
+  "imdb_rating": "6.2",
+  "imdb_votes": 6558,
   "trailer": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "athimanoharam": {
   "imdb_id": "tt37539458",
@@ -2478,7 +2478,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Athimanoharam%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "angry birds movie 3": {
   "imdb_id": "tt32557122",
@@ -2502,7 +2502,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "dada": {
   "imdb_id": "tt37897165",
@@ -2547,7 +2547,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=KING%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "thagappan": {
   "imdb_id": "tt43534206",
@@ -2570,7 +2570,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Thagappan%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  },
  "artificial preview screening": {
   "missing": true,
@@ -2602,5 +2602,50 @@
   "trailer": "https://www.youtube.com/results?search_query=BTS%20World%20Tour%20%27Arirang%27%20in%20Jakarta%3A%20Live%20Viewing%202026%20trailer",
   "missing": false,
   "omdb_at": "2026-12-29T06:00:46.285998+03:00"
+ },
+ "irandu vaanam": {
+  "imdb_id": "tt26439541",
+  "title_en": "Irandu Vaanam",
+  "overview": "",
+  "genres": [
+   "دراما",
+   "رومانسي"
+  ],
+  "runtime": null,
+  "release_date": "2026-10-23",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzgzZWQ1NTAtZTkzNi00NGVlLWEyNzQtOTQzZDZjYWFkYTI1XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+  "director": "Ram Kumar",
+  "cast": [
+   "Mamitha Baiju",
+   "Vishnu Vishal"
+  ],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Irandu%20Vaanam%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
+ },
+ "paradise lost": {
+  "imdb_id": "tt43658893",
+  "title_en": "Paradise Lost",
+  "overview": "A psychological thriller that unfolds when Ryu Sun-woo, a son presumed dead in a school camping bus disappearance nine years ago, miraculously returns alive to his grieving mother, Ryu So-young.",
+  "genres": [
+   "دراما",
+   "غموض",
+   "خيال علمي"
+  ],
+  "runtime": 101,
+  "release_date": "2026-11-06",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGZhZGYzZTYtNDc1Zi00M2Q2LTg1NTYtNGRmZTM3YmRiYTg5XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+  "director": "Yeon Sang-ho",
+  "cast": [
+   "Kim Hyun-joo",
+   "Bae Hyun-Sung"
+  ],
+  "imdb_rating": "6.5",
+  "imdb_votes": 40,
+  "trailer": "https://www.youtube.com/results?search_query=Paradise%20Lost%202026%20trailer",
+  "missing": false,
+  "omdb_at": "2026-12-30T10:58:55.067683+03:00"
  }
 }
