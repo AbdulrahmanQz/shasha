@@ -1154,7 +1154,7 @@
   "imdb_votes": 3165,
   "trailer": "https://www.youtube.com/results?search_query=The%20Cat%20in%20the%20Hat%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "euff 2026 hold onto me": {
   "missing": true,
@@ -1377,7 +1377,7 @@
  },
  "hadoota": {
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00",
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00",
   "imdb_id": "tt43638234",
   "title_en": "Hadoota",
   "overview": "Hadoota (Ahmed Helmy), a 40-year-old thug, can't remember the hiding place of a witness he kidnapped. He resorts to a hypnosis therapist (Amina Khalil) to retrieve this missing information. But, in order to restore his memory, he ...",
@@ -1861,7 +1861,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Hexed%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "paper tiger": {
   "imdb_id": "tt34385689",
@@ -2359,7 +2359,7 @@
   "imdb_votes": 108829,
   "trailer": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "dune part three": {
   "imdb_id": "tt31378509",
@@ -2383,7 +2383,7 @@
   "imdb_votes": 38662,
   "trailer": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Three%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "makkal kaavalan": {
   "imdb_id": "tt43748976",
@@ -2454,7 +2454,7 @@
   "imdb_votes": 6558,
   "trailer": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "athimanoharam": {
   "imdb_id": "tt37539458",
@@ -2478,7 +2478,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Athimanoharam%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "angry birds movie 3": {
   "imdb_id": "tt32557122",
@@ -2502,7 +2502,7 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "dada": {
   "imdb_id": "tt37897165",
@@ -2527,27 +2527,24 @@
   "omdb_at": "2026-12-29T14:10:35.654539+03:00"
  },
  "king": {
-  "imdb_id": "tt41740490",
-  "title_en": "KING",
-  "overview": "King, a champion of the fighting organization, lives, trains, and fights under one roof with his roommate Sam. They compete weekly in grueling matches that leave them bruised and battered. Their landlord and promoter promises to g...",
-  "genres": [
-   "Short",
-   "دراما"
-  ],
-  "runtime": 17,
-  "release_date": "2026-07-26",
-  "poster": "https://m.media-amazon.com/images/M/MV5BODhjMDU3OTktZTcxOS00ZjlhLWEzNzgtZTZkMTU0NmIxYzM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
-  "director": "Morgan Henry",
+  "imdb_id": "tt9855986",
+  "title_en": "King of the Swamp",
+  "overview": "It follows Clive, a bad-tempered but endearing old Swamp Monster, in a place where Fairy Tale creatures live under human rules, expected to ignore the abilities that make them different.",
+  "genres": [],
+  "runtime": null,
+  "release_date": "2027-06-30",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTgwMTYzNTI5MV5BMl5BanBnXkFtZTYwNjE0Mjgy._V1_QL75_UX280_CR0,25,280,280_.jpg",
+  "director": "Thomas Candeland",
   "cast": [
-   "Alessandro Leone",
-   "Charles Landry Casimir",
-   "Kreg Weiss"
+   "Michael Adamthwaite",
+   "Jacob Kenner",
+   "Lucas Kerr"
   ],
   "imdb_rating": "",
   "imdb_votes": null,
-  "trailer": "https://www.youtube.com/results?search_query=KING%202026%20trailer",
+  "trailer": "https://www.youtube.com/results?search_query=King%20of%20the%20Swamp%202027%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "thagappan": {
   "imdb_id": "tt43534206",
@@ -2623,30 +2620,26 @@
   "imdb_votes": null,
   "trailer": "https://www.youtube.com/results?search_query=Irandu%20Vaanam%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "paradise lost": {
-  "imdb_id": "tt43658893",
+  "imdb_id": "tt42205098",
   "title_en": "Paradise Lost",
-  "overview": "A psychological thriller that unfolds when Ryu Sun-woo, a son presumed dead in a school camping bus disappearance nine years ago, miraculously returns alive to his grieving mother, Ryu So-young.",
+  "overview": "Follows the rebellious archangel Lucifer who defies God, is cast into Hell, and rises as Satan to seduce Adam and Eve in the Garden of Eden, triggering the Fall of Man and the loss of Paradise.",
   "genres": [
    "دراما",
-   "غموض",
-   "خيال علمي"
+   "فانتازيا"
   ],
-  "runtime": 101,
-  "release_date": "2026-11-06",
-  "poster": "https://m.media-amazon.com/images/M/MV5BZGZhZGYzZTYtNDc1Zi00M2Q2LTg1NTYtNGRmZTM3YmRiYTg5XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
-  "director": "Yeon Sang-ho",
-  "cast": [
-   "Kim Hyun-joo",
-   "Bae Hyun-Sung"
-  ],
-  "imdb_rating": "6.5",
-  "imdb_votes": 40,
-  "trailer": "https://www.youtube.com/results?search_query=Paradise%20Lost%202026%20trailer",
+  "runtime": null,
+  "release_date": "",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTQ1Nzg3ODQtYzg4ZC00OTYwLTliMGQtNGI3NjEzYWZmMGYzXkEyXkFqcGc@._V1_QL75_UX280_CR0,9,280,414_.jpg",
+  "director": "Roger Avary",
+  "cast": [],
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Paradise%20Lost%202027%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T14:07:27.705764+03:00"
+  "omdb_at": "2027-01-01T20:30:36.657026+03:00"
  },
  "pendulum": {
   "imdb_id": "tt34378250",
