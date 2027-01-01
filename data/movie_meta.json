@@ -2309,7 +2309,7 @@
   "imdb_votes": 104,
   "trailer": "https://www.youtube.com/results?search_query=Mumbo%20Jumbo%202026%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T05:48:31.211441+03:00"
+  "omdb_at": "2027-01-01T11:28:23.583251+03:00"
  },
  "mr bhaarath": {
   "imdb_id": "tt35063806",
@@ -2574,11 +2574,11 @@
  },
  "artificial preview screening": {
   "missing": true,
-  "omdb_at": "2026-12-26T16:15:39.131396+03:00"
+  "omdb_at": "2027-01-01T11:28:23.583251+03:00"
  },
  "avengers doomsday infinity vision": {
   "missing": true,
-  "omdb_at": "2026-12-31T05:48:31.211441+03:00"
+  "omdb_at": "2027-01-01T11:28:23.583251+03:00"
  },
  "bts world tour arirang in jakarta live viewing": {
   "imdb_id": "tt50488328",
@@ -2649,27 +2649,27 @@
   "omdb_at": "2026-12-31T14:07:27.705764+03:00"
  },
  "pendulum": {
-  "imdb_id": "tt0064797",
+  "imdb_id": "tt34378250",
   "title_en": "Pendulum",
-  "overview": "When police captain Frank Matthews is accused of murdering his adulterous wife and her lover he avoids arrest and sets out to find the killer.",
+  "overview": "A couple, journeys to a retreat in New Mexico seeking healing. Patrick grows skeptical of the retreat's leader as Abigail falls under her influence. They wonder if the group's practices offer genuine healing or conceal a terrifyin...",
   "genres": [
-   "جريمة",
-   "دراما",
+   "رعب",
+   "غموض",
    "إثارة"
   ],
-  "runtime": 106,
-  "release_date": "1969-02-14",
-  "poster": "https://m.media-amazon.com/images/M/MV5BNjk4ZGFlNTktYzZmNi00ZGM3LWE3NWQtNDM5NGZhZTRlMzU4XkEyXkFqcGc@._V1_SX600.jpg",
-  "director": "George Schaefer",
+  "runtime": null,
+  "release_date": "2027-01-01",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzcxMzkyOWEtNzMxNC00NDhlLTg3NmYtNGRiODIwZmRjOTdiXkEyXkFqcGc@._V1_QL75_UY562_CR91,0,380,562_.jpg",
+  "director": "Mark Heyman",
   "cast": [
-   "George Peppard",
-   "Jean Seberg",
-   "Richard Kiley"
+   "Joseph Gordon-Levitt",
+   "Phoebe Dynevor",
+   "Norman Reedus"
   ],
-  "imdb_rating": "6.2",
-  "imdb_votes": 817,
-  "trailer": "https://www.youtube.com/results?search_query=Pendulum%201969%20trailer",
+  "imdb_rating": "",
+  "imdb_votes": null,
+  "trailer": "https://www.youtube.com/results?search_query=Pendulum%202027%20trailer",
   "missing": false,
-  "omdb_at": "2026-12-31T05:48:31.211441+03:00"
+  "omdb_at": "2027-01-01T11:28:23.583251+03:00"
  }
 }
