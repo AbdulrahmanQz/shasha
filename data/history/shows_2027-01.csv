@@ -952,3 +952,6 @@ scraped_at,chain,cinema_slug,city,movie_id,title_clean,experience,language,ratin
 2027-01-01T20:30:36+03:00,vox,via-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2027-01-02T03:59+03:00
 2027-01-01T20:30:36+03:00,vox,al-qasr-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,,,2027-01-02T03:59+03:00
 2027-01-01T20:30:36+03:00,vox,sahara-mall-riyadh,riyadh,03a50ba3,Al Oyoon Al Sahera,Standard,عربي,R15,2027-01-02T03:59+03:00
+2027-01-02T02:46:22+03:00,vox,via-riyadh,riyadh,d8f8f003,Jumanji: Open World,Standard,إنجليزي,PG15,2027-01-02T03:00+03:00
+2027-01-02T02:46:22+03:00,vox,al-qasr-mall-riyadh,riyadh,15d70da6,Irandu Vaanam,Standard,تاميلي,PG12,2027-01-02T03:40+03:00
+2027-01-02T02:46:22+03:00,vox,century-corner-riyadh,riyadh,114e6dc0,Dune: Part Three,Standard,إنجليزي,PG15,2027-01-02T03:55+03:00
